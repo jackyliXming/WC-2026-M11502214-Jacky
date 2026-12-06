@@ -59,3 +59,12 @@ Use UE logs and Wireshark MAC-NR PCAP to identify MIB/SIB1, 4-step Random Access
 Reconstruct the UE–gNB message sequence and distinguish RAN access from 5GC registration.
     - - delivery: [李浚銘 Assignment Lab5](https://github.com/jackyliXming/WC-2026-M11502214-Jacky/blob/main/Lab5/Lab%205_%20From%20Initial%20Access%20to%20RRC%20Connection%20Setup.md)
     -  [ ] Peer review : [Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLSfpKvx7YearQIE6tBgbepTxCc5qGPC8sktOcpu58qNb8HB_iA/viewform) (DL: 23:59, Dec.02)
+
+- **LAB6 : NTN Initial Access and RRC Connection Setup
+    -  Assignment Information: [Lab6](https://github.com/zongyi0311/WC-course-2026/tree/main/Lab6)
+    -  **Deadline : 12:00, Dec. 07**
+    - Goal:
+Understand the purpose of F1 handover.
+Trace a successful UE move from the source DU to the target DU using logs and PCAP evidence.
+    - - delivery: [李浚銘 Assignment Lab5](https://github.com/jackyliXming/WC-2026-M11502214-Jacky/blob/main/Lab6/Lab%206_%20NTN%20Initial%20Access%20and%20RRC%20Connection%20Setup.md)
+    -  [ ] Peer review : [Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLSf7LuYRp0jTmfN4hQoChR6NOzXS5q7o7MQa-VEUOvX5YjM2xg/viewform) (DL: 23:59, Dec.09)
