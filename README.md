@@ -66,5 +66,13 @@ Reconstruct the UE–gNB message sequence and distinguish RAN access from 5GC re
     - Goal:
 Understand the purpose of F1 handover.
 Trace a successful UE move from the source DU to the target DU using logs and PCAP evidence.
-    - - delivery: [李浚銘 Assignment Lab5](https://github.com/jackyliXming/WC-2026-M11502214-Jacky/blob/main/Lab6/Lab%206_%20NTN%20Initial%20Access%20and%20RRC%20Connection%20Setup.md)
+    - - delivery: [李浚銘 Assignment Lab6](https://github.com/jackyliXming/WC-2026-M11502214-Jacky/blob/main/Lab6/Lab%206_%20NTN%20Initial%20Access%20and%20RRC%20Connection%20Setup.md)
     -  [ ] Peer review : [Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLSf7LuYRp0jTmfN4hQoChR6NOzXS5q7o7MQa-VEUOvX5YjM2xg/viewform) (DL: 23:59, Dec.09)
+ 
+- **LAB7 : O-RAN Near-RT RIC and xApp
+    -  Assignment Information: [Lab7](https://github.com/zongyi0311/WC-course-2026/tree/main/Lab7)
+    -  **Deadline : 12:00, Dec. 14**
+    - Goal:
+Connect a gNB to a Near-RT RIC over E2, subscribe an xApp to KPM measurements over E42, and observe how the reported KPIs change across Idle / DL / UL traffic — without touching RAN control.
+    - - delivery: [李浚銘 Assignment Lab7](https://github.com/jackyliXming/WC-2026-M11502214-Jacky/blob/main/Lab7/Lab%207_%20O-RAN%20Near-RT%20RIC%20and%20xApp.md)
+    -  [ ] Peer review : [Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLScpTLLROBw1Hvy7dODd7aZQt83lIx5AdUedCdexvX-4gMDTjw/viewform) (DL: 23:59, Dec.16)
